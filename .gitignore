@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Environment / Config
+config.py
+
+# Data
+downloaded_images/
+insert_images.sql
+
+# IDEs
+.vscode/
+.idea/
